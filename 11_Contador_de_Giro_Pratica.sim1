@@ -1,0 +1,49 @@
+<circuit version="1.1.0-SR0" rev="1917" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="mega328-1" mainComp="false" ShowProp="Frequency" Show_id="true" Show_Val="true" Pos="-88,-16" rotation="0" hflip="1" vflip="1" label="mega328-1" idLabPos="0,-20" labelrot="0" valLabPos="4.23237,120.96" valLabRot="0" Frequency="1 MHz" Program="11_Contador_de_Giro/11_Contador_de_Giro/Debug/11_Contador_de_Giro.hex" Auto_Load="false" saveEepr="true" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" SerialMon="-1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-216,-100" rotation="0" hflip="1" vflip="1" label="Hd44780-2" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-192,-44" rotation="0" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="DcMotor" CircId="DcMotor-4" mainComp="false" Show_id="true" Show_Val="false" Pos="-340,-44" rotation="0" hflip="1" vflip="1" label="DcMotor-4" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="5000 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="Subcircuit" CircId="74HC393-6" mainComp="false" Show_id="true" Show_Val="false" Pos="4,-164" rotation="0" hflip="1" vflip="1" label="74HC393-6" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="false" />
+
+<item itemtype="Clock" CircId="Clock-12" mainComp="false" ShowProp="Freq" Show_id="false" Show_Val="true" Pos="-476,28" rotation="0" hflip="1" vflip="1" label="Clock-12" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="60 Hz" Always_On="false" />
+
+<item itemtype="Oscope" CircId="Oscope-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-416,156" rotation="0" hflip="1" vflip="1" label="Oscope-14" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="200000000000" TimPos="-625214730,28712871347,28712871347,28712871347," VolDiv="1.32599,1,1,1," Tunnels=",,,," Trigger="0" Filter="0.1 V" Trigger="0" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="0.0159148,0,0,0," />
+
+<item itemtype="Ground" CircId="Ground-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-252,96" rotation="0" hflip="1" vflip="1" label="Ground-19" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-21" mainComp="false" Pos="-424,8" />
+
+<item itemtype="Node" CircId="Node-24" mainComp="false" Pos="-388,8" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Ground-3-Gnd" endpinid="Hd44780-2-PinRW" pointList="-192,-60,-192,-92" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="mega328-1-PORTB0" endpinid="Hd44780-2-dataPin4" pointList="-96,96,-144,96,-144,-92" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Hd44780-2-dataPin5" endpinid="mega328-1-PORTB1" pointList="-136,-92,-136,120,-12,120,-12,96,-48,96" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Hd44780-2-dataPin6" endpinid="mega328-1-PORTB2" pointList="-128,-92,-128,132,12,132,12,88,-48,88" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="mega328-1-PORTB3" endpinid="Hd44780-2-dataPin7" pointList="-48,80,28,80,28,140,-120,140,-120,-92" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="mega328-1-PORTB5" endpinid="Hd44780-2-PinEn" pointList="-48,64,36,64,36,148,-184,148,-184,-92" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="Hd44780-2-PinRS" endpinid="mega328-1-PORTB4" pointList="-200,-92,-200,164,52,164,52,72,-48,72" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="DcMotor-4-lPin" endpinid="Node-21-0" pointList="-380,-44,-424,-44,-424,8" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Node-21-2" endpinid="Clock-12-outnod" pointList="-424,8,-424,28,-460,28" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="DcMotor-4-rPin" endpinid="Ground-19-Gnd" pointList="-300,-44,-252,-44,-252,80" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Oscope-14-Pin0" endpinid="Node-24-1" pointList="-504,108,-532,108,-532,60,-388,60,-388,8" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="mega328-1-PORTD4" endpinid="Node-24-0" pointList="-96,32,-108,32,-108,8,-388,8" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="Node-24-2" endpinid="Node-21-1" pointList="-388,8,-424,8" />
+
+</circuit>
